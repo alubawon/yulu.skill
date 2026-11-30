@@ -16,6 +16,12 @@
 - 2026-11-24：刘斌人格更新后重新运行全部 11 项 unittest 和 `claude plugin validate --strict .`，均通过；源角色与运行包 `validate --ready` 均通过。persona 和歌词源/运行副本逐字节一致，shared 与 liu-bin 脚本逐字节一致。
 - 脚本 `invoke liu-bin-persona-smoke-test 'chat;聊聊创作'` 成功返回 `real_person` 人格和访谈创作观上下文；这是激活上下文测试，不是实际模型扮演的口吻验收。
 
+## 当前语料清洗
+
+- 2026-11-30：刘斌语言库存从 287 条清洗为 281 条。删除 6 个唯一制作署名条目，共 8 处出现：`作曲 : 郁乐队`（2 处）、`作词 : 郁乐队`（2 处）、`编曲：郁乐队`、`录音棚：Woo Sound Studio`、`录音师：孔德珮`、`混音师：孔德珮`。没有新增或修改歌词正文。
+- 通用规范化器新增明确字段署名过滤，不按长度过滤；`鲜血`、`离开`、`尽管来`、`Sorrow` 等短歌词保留。未发现独立的 `郁乐队`、`：`、`:`, `【`、`】` 语料条目。
+- 源原文与运行包原文一致，源/运行 corpus 一致，所有 occurrence 行号通过校验；shared 与 liu-bin 脚本一致。17 项 unittest、严格插件校验、源/运行包 `validate --ready` 通过。旧 `segments.json` 保留作历史审计，不代表当前库存。
+
 ## 待验证/限制
 
 - 2026-11-25：用户报告每条输入出现 `UserPromptSubmit hook error: /bin/sh: /scripts/yulu.py: No such file or directory`。根因是 Skill frontmatter hook 中 `${CLAUDE_SKILL_DIR}` 未注入，路径展开为空。官方 hook 文档仅支持以 `${CLAUDE_PROJECT_DIR}`、`${CLAUDE_PLUGIN_ROOT}`、`${CLAUDE_PLUGIN_DATA}` 引用路径；现已改为插件级共享 hook，并移除 Skill 内的重复注册。新增无 `CLAUDE_SKILL_DIR` 的真实 subprocess 回归测试。

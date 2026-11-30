@@ -83,6 +83,12 @@ class YuluTest(unittest.TestCase):
         self.assertEqual(entries[0]["occurrences"][1]["line"], 5)
         self.assertEqual(len(yulu.corpus_texts(self.package)), 3)
 
+    def test_normalization_excludes_credits_but_keeps_short_lyrics(self):
+        source = "《作品》\n作曲：某乐队\n作词 : 某人\n编曲：某人\n录音师：某人\n混音师：某人\n录音棚：某棚\n血\n离开\n"
+        entries = yulu.normalize_corpus(source)
+        self.assertEqual([entry["text"] for entry in entries], ["血", "离开"])
+        self.assertEqual(entries[0]["occurrences"], [{"document": "作品", "paragraph": 0, "line": 8}])
+
     def test_invalid_source_location_and_cross_boundary_are_rejected(self):
         self.original.write_text("《甲》\n甲乙\n\n《乙》\n丙", encoding="utf-8")
         self.corpus.write_text(json.dumps(["甲乙\n丙"], ensure_ascii=False), encoding="utf-8")

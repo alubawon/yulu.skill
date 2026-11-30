@@ -20,6 +20,11 @@ MANIFEST_KEYS = {"schema_version", "id", "display_name", "modes", "default_mode"
 PERSONA_SECTIONS = ("background", "personality_values", "goals_desires", "user_relationship", "likes", "dislikes_boundaries", "language_style")
 EVIDENCE_TYPES = {"user_setting", "biography", "interview", "work_text", "inference"}
 STATUSES = {"confirmed", "draft", "rejected"}
+PRODUCTION_CREDIT_PATTERN = re.compile(
+    r"^(?:作曲|作词|编曲|录音棚|录音室|录音师|混音师|母带师|制作人|制作|出品人|出品)"
+    r"\s*[：:]\s*\S.*$"
+)
+
 
 
 class YuluError(ValueError):
@@ -154,6 +159,8 @@ def normalize_corpus(source):
         if re.fullmatch(r"《[^《》\n]+》", text):
             document = text[1:-1]
             paragraph = 0
+            continue
+        if PRODUCTION_CREDIT_PATTERN.fullmatch(text):
             continue
         atom = atoms.setdefault(text, {"id": entry_id(text), "text": text, "occurrences": []})
         atom["occurrences"].append({"document": document, "paragraph": paragraph, "line": line_number})

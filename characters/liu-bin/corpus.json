@@ -62,17 +62,17 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 555
+        "line": 542
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 559
+        "line": 546
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 567
+        "line": 554
       }
     ]
   },
@@ -1532,45 +1532,13 @@
     ]
   },
   {
-    "id": "line-8d30eb96b47b7bc8",
-    "text": "作曲 : 郁乐队",
-    "occurrences": [
-      {
-        "document": "异海之王",
-        "paragraph": 0,
-        "line": 218
-      },
-      {
-        "document": "逆时针旋转",
-        "paragraph": 0,
-        "line": 483
-      }
-    ]
-  },
-  {
-    "id": "line-63f377bea045bb59",
-    "text": "作词 : 郁乐队",
-    "occurrences": [
-      {
-        "document": "异海之王",
-        "paragraph": 0,
-        "line": 219
-      },
-      {
-        "document": "逆时针旋转",
-        "paragraph": 0,
-        "line": 482
-      }
-    ]
-  },
-  {
     "id": "line-76985aa22042b6cd",
     "text": "遗憾在孤单时爆发 未消散",
     "occurrences": [
       {
         "document": "异海之王",
         "paragraph": 0,
-        "line": 220
+        "line": 218
       }
     ]
   },
@@ -1581,7 +1549,7 @@
       {
         "document": "异海之王",
         "paragraph": 0,
-        "line": 221
+        "line": 219
       }
     ]
   },
@@ -1592,7 +1560,7 @@
       {
         "document": "异海之王",
         "paragraph": 0,
-        "line": 222
+        "line": 220
       }
     ]
   },
@@ -1603,13 +1571,45 @@
       {
         "document": "异海之王",
         "paragraph": 0,
-        "line": 223
+        "line": 221
       }
     ]
   },
   {
     "id": "line-e6b0ebf4be393a6e",
     "text": "是谁被蒙住双眼 低下头",
+    "occurrences": [
+      {
+        "document": "异海之王",
+        "paragraph": 1,
+        "line": 223
+      },
+      {
+        "document": "异海之王",
+        "paragraph": 3,
+        "line": 243
+      }
+    ]
+  },
+  {
+    "id": "line-ed94ef05f6dace5a",
+    "text": "清晰了你的轮廓",
+    "occurrences": [
+      {
+        "document": "异海之王",
+        "paragraph": 1,
+        "line": 224
+      },
+      {
+        "document": "异海之王",
+        "paragraph": 3,
+        "line": 244
+      }
+    ]
+  },
+  {
+    "id": "line-bbd8574476d73226",
+    "text": "起航 带你到未知地平线",
     "occurrences": [
       {
         "document": "异海之王",
@@ -1624,8 +1624,8 @@
     ]
   },
   {
-    "id": "line-ed94ef05f6dace5a",
-    "text": "清晰了你的轮廓",
+    "id": "line-4803d12564da98dc",
+    "text": "承载我所有的船",
     "occurrences": [
       {
         "document": "异海之王",
@@ -1640,45 +1640,13 @@
     ]
   },
   {
-    "id": "line-bbd8574476d73226",
-    "text": "起航 带你到未知地平线",
-    "occurrences": [
-      {
-        "document": "异海之王",
-        "paragraph": 1,
-        "line": 227
-      },
-      {
-        "document": "异海之王",
-        "paragraph": 3,
-        "line": 247
-      }
-    ]
-  },
-  {
-    "id": "line-4803d12564da98dc",
-    "text": "承载我所有的船",
-    "occurrences": [
-      {
-        "document": "异海之王",
-        "paragraph": 1,
-        "line": 228
-      },
-      {
-        "document": "异海之王",
-        "paragraph": 3,
-        "line": 248
-      }
-    ]
-  },
-  {
     "id": "line-26450629a31f5c5f",
     "text": "荆棘路自开",
     "occurrences": [
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 230
+        "line": 228
       }
     ]
   },
@@ -1689,7 +1657,7 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 231
+        "line": 229
       }
     ]
   },
@@ -1700,7 +1668,7 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 232
+        "line": 230
       }
     ]
   },
@@ -1711,7 +1679,7 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 233
+        "line": 231
       }
     ]
   },
@@ -1722,7 +1690,7 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 234
+        "line": 232
       }
     ]
   },
@@ -1733,7 +1701,7 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 235
+        "line": 233
       }
     ]
   },
@@ -1744,7 +1712,7 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 236
+        "line": 234
       }
     ]
   },
@@ -1755,7 +1723,7 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 237
+        "line": 235
       }
     ]
   },
@@ -1766,32 +1734,32 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 238
+        "line": 236
       },
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 241
+        "line": 239
       },
       {
         "document": "异海之王",
         "paragraph": 4,
-        "line": 250
+        "line": 248
       },
       {
         "document": "异海之王",
         "paragraph": 4,
-        "line": 253
+        "line": 251
       },
       {
         "document": "异海之王",
         "paragraph": 5,
-        "line": 257
+        "line": 255
       },
       {
         "document": "异海之王",
         "paragraph": 5,
-        "line": 260
+        "line": 258
       }
     ]
   },
@@ -1802,23 +1770,44 @@
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 239
+        "line": 237
       },
       {
         "document": "异海之王",
         "paragraph": 4,
-        "line": 251
+        "line": 249
       },
       {
         "document": "异海之王",
         "paragraph": 5,
-        "line": 258
+        "line": 256
       }
     ]
   },
   {
     "id": "line-737fa2847ea62207",
     "text": "为所欲为",
+    "occurrences": [
+      {
+        "document": "异海之王",
+        "paragraph": 2,
+        "line": 238
+      },
+      {
+        "document": "异海之王",
+        "paragraph": 4,
+        "line": 250
+      },
+      {
+        "document": "异海之王",
+        "paragraph": 5,
+        "line": 257
+      }
+    ]
+  },
+  {
+    "id": "line-e053d1f3c3a925d4",
+    "text": "至万象更变",
     "occurrences": [
       {
         "document": "异海之王",
@@ -1838,44 +1827,23 @@
     ]
   },
   {
-    "id": "line-e053d1f3c3a925d4",
-    "text": "至万象更变",
-    "occurrences": [
-      {
-        "document": "异海之王",
-        "paragraph": 2,
-        "line": 242
-      },
-      {
-        "document": "异海之王",
-        "paragraph": 4,
-        "line": 254
-      },
-      {
-        "document": "异海之王",
-        "paragraph": 5,
-        "line": 261
-      }
-    ]
-  },
-  {
     "id": "line-f55904186bcd0337",
     "text": "舍我其谁",
     "occurrences": [
       {
         "document": "异海之王",
         "paragraph": 2,
-        "line": 243
+        "line": 241
       },
       {
         "document": "异海之王",
         "paragraph": 4,
-        "line": 255
+        "line": 253
       },
       {
         "document": "异海之王",
         "paragraph": 5,
-        "line": 262
+        "line": 260
       }
     ]
   },
@@ -1886,7 +1854,7 @@
       {
         "document": "异海之王",
         "paragraph": 6,
-        "line": 264
+        "line": 262
       }
     ]
   },
@@ -1897,12 +1865,12 @@
       {
         "document": "悲伤之旅",
         "paragraph": 0,
-        "line": 267
+        "line": 265
       },
       {
         "document": "悲伤之旅",
         "paragraph": 6,
-        "line": 301
+        "line": 299
       }
     ]
   },
@@ -1913,7 +1881,7 @@
       {
         "document": "悲伤之旅",
         "paragraph": 0,
-        "line": 268
+        "line": 266
       }
     ]
   },
@@ -1924,7 +1892,7 @@
       {
         "document": "悲伤之旅",
         "paragraph": 0,
-        "line": 269
+        "line": 267
       }
     ]
   },
@@ -1935,7 +1903,7 @@
       {
         "document": "悲伤之旅",
         "paragraph": 0,
-        "line": 270
+        "line": 268
       }
     ]
   },
@@ -1946,28 +1914,44 @@
       {
         "document": "悲伤之旅",
         "paragraph": 0,
-        "line": 271
+        "line": 269
       },
       {
         "document": "悲伤之旅",
         "paragraph": 0,
-        "line": 273
+        "line": 271
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 1,
+        "line": 278
       },
       {
         "document": "悲伤之旅",
         "paragraph": 1,
         "line": 280
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 1,
-        "line": 282
       }
     ]
   },
   {
     "id": "line-8ff685e24731f039",
     "text": "who can give me a hug",
+    "occurrences": [
+      {
+        "document": "悲伤之旅",
+        "paragraph": 0,
+        "line": 270
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 1,
+        "line": 279
+      }
+    ]
+  },
+  {
+    "id": "line-7e38607c907112d2",
+    "text": "sadness trip lets go",
     "occurrences": [
       {
         "document": "悲伤之旅",
@@ -1982,29 +1966,13 @@
     ]
   },
   {
-    "id": "line-7e38607c907112d2",
-    "text": "sadness trip lets go",
-    "occurrences": [
-      {
-        "document": "悲伤之旅",
-        "paragraph": 0,
-        "line": 274
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 1,
-        "line": 283
-      }
-    ]
-  },
-  {
     "id": "line-1c1288d2459068a0",
     "text": "呼吸急促 加快脚步 交汇之处",
     "occurrences": [
       {
         "document": "悲伤之旅",
         "paragraph": 1,
-        "line": 276
+        "line": 274
       }
     ]
   },
@@ -2015,7 +1983,7 @@
       {
         "document": "悲伤之旅",
         "paragraph": 1,
-        "line": 277
+        "line": 275
       }
     ]
   },
@@ -2026,7 +1994,7 @@
       {
         "document": "悲伤之旅",
         "paragraph": 1,
-        "line": 278
+        "line": 276
       }
     ]
   },
@@ -2037,13 +2005,65 @@
       {
         "document": "悲伤之旅",
         "paragraph": 1,
-        "line": 279
+        "line": 277
       }
     ]
   },
   {
     "id": "line-cc96303f417f39b3",
     "text": "WOO This is not my fault Finally I do",
+    "occurrences": [
+      {
+        "document": "悲伤之旅",
+        "paragraph": 2,
+        "line": 283
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 3,
+        "line": 287
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 4,
+        "line": 291
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 5,
+        "line": 295
+      }
+    ]
+  },
+  {
+    "id": "line-970bb9a6f8f839f2",
+    "text": "Everything I can",
+    "occurrences": [
+      {
+        "document": "悲伤之旅",
+        "paragraph": 2,
+        "line": 284
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 3,
+        "line": 288
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 4,
+        "line": 292
+      },
+      {
+        "document": "悲伤之旅",
+        "paragraph": 5,
+        "line": 296
+      }
+    ]
+  },
+  {
+    "id": "line-44390bd2f5aacfa2",
+    "text": "Finally I said the sadness trip is like a SHIT! SHIT! SHIT!",
     "occurrences": [
       {
         "document": "悲伤之旅",
@@ -2068,65 +2088,13 @@
     ]
   },
   {
-    "id": "line-970bb9a6f8f839f2",
-    "text": "Everything I can",
-    "occurrences": [
-      {
-        "document": "悲伤之旅",
-        "paragraph": 2,
-        "line": 286
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 3,
-        "line": 290
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 4,
-        "line": 294
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 5,
-        "line": 298
-      }
-    ]
-  },
-  {
-    "id": "line-44390bd2f5aacfa2",
-    "text": "Finally I said the sadness trip is like a SHIT! SHIT! SHIT!",
-    "occurrences": [
-      {
-        "document": "悲伤之旅",
-        "paragraph": 2,
-        "line": 287
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 3,
-        "line": 291
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 4,
-        "line": 295
-      },
-      {
-        "document": "悲伤之旅",
-        "paragraph": 5,
-        "line": 299
-      }
-    ]
-  },
-  {
     "id": "line-44a6c9186b3bac49",
     "text": "我站在齐胸的水中撒下一张破旧的网，",
     "occurrences": [
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 304
+        "line": 302
       }
     ]
   },
@@ -2137,7 +2105,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 305
+        "line": 303
       }
     ]
   },
@@ -2148,7 +2116,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 306
+        "line": 304
       }
     ]
   },
@@ -2159,7 +2127,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 307
+        "line": 305
       }
     ]
   },
@@ -2170,7 +2138,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 308
+        "line": 306
       }
     ]
   },
@@ -2181,7 +2149,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 309
+        "line": 307
       }
     ]
   },
@@ -2192,7 +2160,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 310
+        "line": 308
       }
     ]
   },
@@ -2203,7 +2171,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 311
+        "line": 309
       }
     ]
   },
@@ -2214,7 +2182,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 312
+        "line": 310
       }
     ]
   },
@@ -2225,7 +2193,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 313
+        "line": 311
       }
     ]
   },
@@ -2236,7 +2204,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 314
+        "line": 312
       }
     ]
   },
@@ -2247,7 +2215,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 315
+        "line": 313
       }
     ]
   },
@@ -2258,7 +2226,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 316
+        "line": 314
       }
     ]
   },
@@ -2269,7 +2237,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 317
+        "line": 315
       }
     ]
   },
@@ -2280,7 +2248,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 318
+        "line": 316
       }
     ]
   },
@@ -2291,7 +2259,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 319
+        "line": 317
       }
     ]
   },
@@ -2302,7 +2270,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 320
+        "line": 318
       }
     ]
   },
@@ -2313,7 +2281,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 321
+        "line": 319
       }
     ]
   },
@@ -2324,7 +2292,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 322
+        "line": 320
       }
     ]
   },
@@ -2335,7 +2303,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 323
+        "line": 321
       }
     ]
   },
@@ -2346,7 +2314,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 324
+        "line": 322
       }
     ]
   },
@@ -2357,7 +2325,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 325
+        "line": 323
       }
     ]
   },
@@ -2368,7 +2336,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 326
+        "line": 324
       }
     ]
   },
@@ -2379,7 +2347,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 327
+        "line": 325
       }
     ]
   },
@@ -2390,7 +2358,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 328
+        "line": 326
       }
     ]
   },
@@ -2401,7 +2369,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 329
+        "line": 327
       }
     ]
   },
@@ -2412,7 +2380,7 @@
       {
         "document": "惊恐症",
         "paragraph": 0,
-        "line": 330
+        "line": 328
       }
     ]
   },
@@ -2423,7 +2391,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 333
+        "line": 331
       }
     ]
   },
@@ -2434,7 +2402,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 334
+        "line": 332
       }
     ]
   },
@@ -2445,7 +2413,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 335
+        "line": 333
       }
     ]
   },
@@ -2456,7 +2424,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 336
+        "line": 334
       }
     ]
   },
@@ -2467,13 +2435,45 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 337
+        "line": 335
       }
     ]
   },
   {
     "id": "line-c75f240132be8b18",
     "text": "黑暗吞尽所有光，",
+    "occurrences": [
+      {
+        "document": "斑希的眼泪",
+        "paragraph": 0,
+        "line": 336
+      },
+      {
+        "document": "斑希的眼泪",
+        "paragraph": 0,
+        "line": 351
+      }
+    ]
+  },
+  {
+    "id": "line-e8629de104f42e54",
+    "text": "离别时刻放声唱。",
+    "occurrences": [
+      {
+        "document": "斑希的眼泪",
+        "paragraph": 0,
+        "line": 337
+      },
+      {
+        "document": "斑希的眼泪",
+        "paragraph": 0,
+        "line": 352
+      }
+    ]
+  },
+  {
+    "id": "line-0db2460df1ab50ca",
+    "text": "我们不该去比较",
     "occurrences": [
       {
         "document": "斑希的眼泪",
@@ -2488,8 +2488,8 @@
     ]
   },
   {
-    "id": "line-e8629de104f42e54",
-    "text": "离别时刻放声唱。",
+    "id": "line-12ee34a6821f4952",
+    "text": "人们受过的煎熬",
     "occurrences": [
       {
         "document": "斑希的眼泪",
@@ -2504,8 +2504,8 @@
     ]
   },
   {
-    "id": "line-0db2460df1ab50ca",
-    "text": "我们不该去比较",
+    "id": "line-aa7c25489539d85d",
+    "text": "明天 我已成废墟的火焰",
     "occurrences": [
       {
         "document": "斑希的眼泪",
@@ -2515,13 +2515,13 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 355
+        "line": 359
       }
     ]
   },
   {
-    "id": "line-12ee34a6821f4952",
-    "text": "人们受过的煎熬",
+    "id": "line-8cb8b4629fb2c9d3",
+    "text": "燃烧是我唯一的语言",
     "occurrences": [
       {
         "document": "斑希的眼泪",
@@ -2531,13 +2531,13 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 356
+        "line": 360
       }
     ]
   },
   {
-    "id": "line-aa7c25489539d85d",
-    "text": "明天 我已成废墟的火焰",
+    "id": "line-5d94b41d734034fb",
+    "text": "照亮我 死在路上的明天",
     "occurrences": [
       {
         "document": "斑希的眼泪",
@@ -2552,45 +2552,13 @@
     ]
   },
   {
-    "id": "line-8cb8b4629fb2c9d3",
-    "text": "燃烧是我唯一的语言",
-    "occurrences": [
-      {
-        "document": "斑希的眼泪",
-        "paragraph": 0,
-        "line": 343
-      },
-      {
-        "document": "斑希的眼泪",
-        "paragraph": 0,
-        "line": 362
-      }
-    ]
-  },
-  {
-    "id": "line-5d94b41d734034fb",
-    "text": "照亮我 死在路上的明天",
-    "occurrences": [
-      {
-        "document": "斑希的眼泪",
-        "paragraph": 0,
-        "line": 344
-      },
-      {
-        "document": "斑希的眼泪",
-        "paragraph": 0,
-        "line": 363
-      }
-    ]
-  },
-  {
     "id": "line-8ebb8a9486672a2e",
     "text": "她把重要的事情说了三遍",
     "occurrences": [
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 345
+        "line": 343
       }
     ]
   },
@@ -2601,7 +2569,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 346
+        "line": 344
       }
     ]
   },
@@ -2612,7 +2580,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 347
+        "line": 345
       }
     ]
   },
@@ -2623,7 +2591,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 348
+        "line": 346
       }
     ]
   },
@@ -2634,7 +2602,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 349
+        "line": 347
       }
     ]
   },
@@ -2645,7 +2613,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 350
+        "line": 348
       }
     ]
   },
@@ -2656,7 +2624,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 351
+        "line": 349
       }
     ]
   },
@@ -2667,7 +2635,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 352
+        "line": 350
       }
     ]
   },
@@ -2678,7 +2646,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 357
+        "line": 355
       }
     ]
   },
@@ -2689,7 +2657,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 358
+        "line": 356
       }
     ]
   },
@@ -2700,7 +2668,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 359
+        "line": 357
       }
     ]
   },
@@ -2711,7 +2679,7 @@
       {
         "document": "斑希的眼泪",
         "paragraph": 0,
-        "line": 360
+        "line": 358
       }
     ]
   },
@@ -2722,7 +2690,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 366
+        "line": 364
       }
     ]
   },
@@ -2733,7 +2701,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 367
+        "line": 365
       }
     ]
   },
@@ -2744,7 +2712,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 368
+        "line": 366
       }
     ]
   },
@@ -2755,7 +2723,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 369
+        "line": 367
       }
     ]
   },
@@ -2766,7 +2734,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 370
+        "line": 368
       }
     ]
   },
@@ -2777,7 +2745,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 371
+        "line": 369
       }
     ]
   },
@@ -2788,12 +2756,17 @@
       {
         "document": "无人之境",
         "paragraph": 0,
+        "line": 370
+      },
+      {
+        "document": "无人之境",
+        "paragraph": 0,
         "line": 372
       },
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 374
+        "line": 382
       },
       {
         "document": "无人之境",
@@ -2819,11 +2792,6 @@
         "document": "无人之境",
         "paragraph": 0,
         "line": 392
-      },
-      {
-        "document": "无人之境",
-        "paragraph": 0,
-        "line": 394
       }
     ]
   },
@@ -2834,12 +2802,17 @@
       {
         "document": "无人之境",
         "paragraph": 0,
+        "line": 371
+      },
+      {
+        "document": "无人之境",
+        "paragraph": 0,
         "line": 373
       },
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 375
+        "line": 383
       },
       {
         "document": "无人之境",
@@ -2865,11 +2838,6 @@
         "document": "无人之境",
         "paragraph": 0,
         "line": 393
-      },
-      {
-        "document": "无人之境",
-        "paragraph": 0,
-        "line": 395
       }
     ]
   },
@@ -2880,7 +2848,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 376
+        "line": 374
       }
     ]
   },
@@ -2891,7 +2859,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 377
+        "line": 375
       }
     ]
   },
@@ -2902,7 +2870,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 378
+        "line": 376
       }
     ]
   },
@@ -2913,7 +2881,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 379
+        "line": 377
       }
     ]
   },
@@ -2924,7 +2892,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 380
+        "line": 378
       }
     ]
   },
@@ -2935,7 +2903,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 381
+        "line": 379
       }
     ]
   },
@@ -2946,7 +2914,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 382
+        "line": 380
       }
     ]
   },
@@ -2957,7 +2925,7 @@
       {
         "document": "无人之境",
         "paragraph": 0,
-        "line": 383
+        "line": 381
       }
     ]
   },
@@ -2968,7 +2936,7 @@
       {
         "document": "永恒的守望",
         "paragraph": 0,
-        "line": 398
+        "line": 396
       }
     ]
   },
@@ -2979,7 +2947,7 @@
       {
         "document": "永恒的守望",
         "paragraph": 0,
-        "line": 399
+        "line": 397
       }
     ]
   },
@@ -2990,8 +2958,45 @@
       {
         "document": "永恒的守望",
         "paragraph": 0,
+        "line": 398
+      },
+      {
+        "document": "永恒的守望",
+        "paragraph": 0,
         "line": 400
       },
+      {
+        "document": "永恒的守望",
+        "paragraph": 0,
+        "line": 406
+      }
+    ]
+  },
+  {
+    "id": "line-349736a1245d63a9",
+    "text": "濒死前 万念俱灰 即堕入无尽长眠",
+    "occurrences": [
+      {
+        "document": "永恒的守望",
+        "paragraph": 0,
+        "line": 399
+      },
+      {
+        "document": "永恒的守望",
+        "paragraph": 0,
+        "line": 401
+      },
+      {
+        "document": "永恒的守望",
+        "paragraph": 0,
+        "line": 407
+      }
+    ]
+  },
+  {
+    "id": "line-2c05a74cd16bcd05",
+    "text": "被过去 锁在无尽回忆里",
+    "occurrences": [
       {
         "document": "永恒的守望",
         "paragraph": 0,
@@ -3005,14 +3010,9 @@
     ]
   },
   {
-    "id": "line-349736a1245d63a9",
-    "text": "濒死前 万念俱灰 即堕入无尽长眠",
+    "id": "line-3b32c3a389ff0726",
+    "text": "离不开 回不来（谁曾感到我存在）",
     "occurrences": [
-      {
-        "document": "永恒的守望",
-        "paragraph": 0,
-        "line": 401
-      },
       {
         "document": "永恒的守望",
         "paragraph": 0,
@@ -3026,8 +3026,8 @@
     ]
   },
   {
-    "id": "line-2c05a74cd16bcd05",
-    "text": "被过去 锁在无尽回忆里",
+    "id": "line-7d12c4e079d81224",
+    "text": "那时光 总是一去不复返",
     "occurrences": [
       {
         "document": "永恒的守望",
@@ -3042,8 +3042,8 @@
     ]
   },
   {
-    "id": "line-3b32c3a389ff0726",
-    "text": "离不开 回不来（谁曾感到我存在）",
+    "id": "line-1a23eafbef46078d",
+    "text": "离不开 回不来",
     "occurrences": [
       {
         "document": "永恒的守望",
@@ -3058,40 +3058,40 @@
     ]
   },
   {
-    "id": "line-7d12c4e079d81224",
-    "text": "那时光 总是一去不复返",
-    "occurrences": [
-      {
-        "document": "永恒的守望",
-        "paragraph": 0,
-        "line": 406
-      },
-      {
-        "document": "永恒的守望",
-        "paragraph": 0,
-        "line": 412
-      }
-    ]
-  },
-  {
-    "id": "line-1a23eafbef46078d",
-    "text": "离不开 回不来",
-    "occurrences": [
-      {
-        "document": "永恒的守望",
-        "paragraph": 0,
-        "line": 407
-      },
-      {
-        "document": "永恒的守望",
-        "paragraph": 0,
-        "line": 413
-      }
-    ]
-  },
-  {
     "id": "line-2eb1f8be20b86982",
     "text": "别怕会失去 坚定不移 生死相依",
+    "occurrences": [
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 414
+      },
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 430
+      }
+    ]
+  },
+  {
+    "id": "line-757a46d8f9655cb3",
+    "text": "那就让我拉住你颤抖的手",
+    "occurrences": [
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 415
+      },
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 431
+      }
+    ]
+  },
+  {
+    "id": "line-fc0c402ca7453cd9",
+    "text": "现实在拍打 信仰崩塌",
     "occurrences": [
       {
         "document": "轮回之海",
@@ -3106,8 +3106,8 @@
     ]
   },
   {
-    "id": "line-757a46d8f9655cb3",
-    "text": "那就让我拉住你颤抖的手",
+    "id": "line-39a791a57008c2ca",
+    "text": "蚕食折磨着脆弱的心",
     "occurrences": [
       {
         "document": "轮回之海",
@@ -3122,8 +3122,8 @@
     ]
   },
   {
-    "id": "line-fc0c402ca7453cd9",
-    "text": "现实在拍打 信仰崩塌",
+    "id": "line-4792dceeb2a5f9c9",
+    "text": "以牙还牙 以眼还眼 绝不被动去接受",
     "occurrences": [
       {
         "document": "轮回之海",
@@ -3133,39 +3133,7 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 434
-      }
-    ]
-  },
-  {
-    "id": "line-39a791a57008c2ca",
-    "text": "蚕食折磨着脆弱的心",
-    "occurrences": [
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 419
-      },
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 435
-      }
-    ]
-  },
-  {
-    "id": "line-4792dceeb2a5f9c9",
-    "text": "以牙还牙 以眼还眼 绝不被动去接受",
-    "occurrences": [
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 420
-      },
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 426
+        "line": 424
       }
     ]
   },
@@ -3176,18 +3144,50 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 421
+        "line": 419
       },
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 427
+        "line": 425
       }
     ]
   },
   {
     "id": "line-6295ad7055d03bc5",
     "text": "来 深呼吸",
+    "occurrences": [
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 420
+      },
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 434
+      }
+    ]
+  },
+  {
+    "id": "line-dfc48b4040e92310",
+    "text": "在控制你的想法 再将一切全部抹杀",
+    "occurrences": [
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 421
+      },
+      {
+        "document": "轮回之海",
+        "paragraph": 0,
+        "line": 435
+      }
+    ]
+  },
+  {
+    "id": "line-e977f05b2025c98b",
+    "text": "尽管来",
     "occurrences": [
       {
         "document": "轮回之海",
@@ -3202,8 +3202,8 @@
     ]
   },
   {
-    "id": "line-dfc48b4040e92310",
-    "text": "在控制你的想法 再将一切全部抹杀",
+    "id": "line-78358bbb9da56b55",
+    "text": "风浪中感受不安 恐惧中更加勇敢",
     "occurrences": [
       {
         "document": "轮回之海",
@@ -3218,45 +3218,13 @@
     ]
   },
   {
-    "id": "line-e977f05b2025c98b",
-    "text": "尽管来",
-    "occurrences": [
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 424
-      },
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 438
-      }
-    ]
-  },
-  {
-    "id": "line-78358bbb9da56b55",
-    "text": "风浪中感受不安 恐惧中更加勇敢",
-    "occurrences": [
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 425
-      },
-      {
-        "document": "轮回之海",
-        "paragraph": 0,
-        "line": 439
-      }
-    ]
-  },
-  {
     "id": "line-8635673982400c47",
     "text": "在狂风暴雨伫立",
     "occurrences": [
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 428
+        "line": 426
       }
     ]
   },
@@ -3267,7 +3235,7 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 429
+        "line": 427
       }
     ]
   },
@@ -3278,7 +3246,7 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 430
+        "line": 428
       }
     ]
   },
@@ -3289,7 +3257,7 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 431
+        "line": 429
       }
     ]
   },
@@ -3300,7 +3268,7 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 440
+        "line": 438
       }
     ]
   },
@@ -3311,7 +3279,7 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 441
+        "line": 439
       }
     ]
   },
@@ -3322,7 +3290,7 @@
       {
         "document": "轮回之海",
         "paragraph": 0,
-        "line": 442
+        "line": 440
       }
     ]
   },
@@ -3333,7 +3301,7 @@
       {
         "document": "逆向穿行",
         "paragraph": 0,
-        "line": 445
+        "line": 443
       }
     ]
   },
@@ -3344,7 +3312,7 @@
       {
         "document": "逆向穿行",
         "paragraph": 0,
-        "line": 446
+        "line": 444
       }
     ]
   },
@@ -3355,7 +3323,7 @@
       {
         "document": "逆向穿行",
         "paragraph": 0,
-        "line": 447
+        "line": 445
       }
     ]
   },
@@ -3366,13 +3334,55 @@
       {
         "document": "逆向穿行",
         "paragraph": 0,
-        "line": 448
+        "line": 446
       }
     ]
   },
   {
     "id": "line-efbd57ecf717bc35",
     "text": "肆意挥霍的年代 绚烂之后的悲哀",
+    "occurrences": [
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 447
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 451
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 460
+      }
+    ]
+  },
+  {
+    "id": "line-272ef5dcf46611d3",
+    "text": "曾经坚定的信仰 希望并非你所想象",
+    "occurrences": [
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 448
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 452
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 461
+      }
+    ]
+  },
+  {
+    "id": "line-a509d36975d107a6",
+    "text": "青春 飞速的流逝 时间 从不会停止",
     "occurrences": [
       {
         "document": "逆向穿行",
@@ -3392,8 +3402,8 @@
     ]
   },
   {
-    "id": "line-272ef5dcf46611d3",
-    "text": "曾经坚定的信仰 希望并非你所想象",
+    "id": "line-576f1127d82ba4e7",
+    "text": "谁曾觊觎万事仰望 将自己封存变成历史",
     "occurrences": [
       {
         "document": "逆向穿行",
@@ -3413,14 +3423,9 @@
     ]
   },
   {
-    "id": "line-a509d36975d107a6",
-    "text": "青春 飞速的流逝 时间 从不会停止",
+    "id": "line-1d95cb6a76e3e49c",
+    "text": "再见 曾经莫名的伤感",
     "occurrences": [
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 451
-      },
       {
         "document": "逆向穿行",
         "paragraph": 0,
@@ -3430,18 +3435,18 @@
         "document": "逆向穿行",
         "paragraph": 0,
         "line": 464
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 469
       }
     ]
   },
   {
-    "id": "line-576f1127d82ba4e7",
-    "text": "谁曾觊觎万事仰望 将自己封存变成历史",
+    "id": "line-840cbc7cbb6d7a88",
+    "text": "继续 无能为力的遗憾",
     "occurrences": [
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 452
-      },
       {
         "document": "逆向穿行",
         "paragraph": 0,
@@ -3451,12 +3456,17 @@
         "document": "逆向穿行",
         "paragraph": 0,
         "line": 465
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 470
       }
     ]
   },
   {
-    "id": "line-1d95cb6a76e3e49c",
-    "text": "再见 曾经莫名的伤感",
+    "id": "line-3cad582905248b8c",
+    "text": "就让悲伤推动梦想 带我逆向穿行",
     "occurrences": [
       {
         "document": "逆向穿行",
@@ -3476,8 +3486,8 @@
     ]
   },
   {
-    "id": "line-840cbc7cbb6d7a88",
-    "text": "继续 无能为力的遗憾",
+    "id": "line-0c875821c84433fa",
+    "text": "当希望代替那忧伤离开了我",
     "occurrences": [
       {
         "document": "逆向穿行",
@@ -3493,12 +3503,22 @@
         "document": "逆向穿行",
         "paragraph": 0,
         "line": 472
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 474
+      },
+      {
+        "document": "逆向穿行",
+        "paragraph": 0,
+        "line": 476
       }
     ]
   },
   {
-    "id": "line-3cad582905248b8c",
-    "text": "就让悲伤推动梦想 带我逆向穿行",
+    "id": "line-298997fe6ca89b3c",
+    "text": "温暖谁的幸福 让我羡慕",
     "occurrences": [
       {
         "document": "逆向穿行",
@@ -3514,53 +3534,6 @@
         "document": "逆向穿行",
         "paragraph": 0,
         "line": 473
-      }
-    ]
-  },
-  {
-    "id": "line-0c875821c84433fa",
-    "text": "当希望代替那忧伤离开了我",
-    "occurrences": [
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 460
-      },
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 469
-      },
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 474
-      },
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 476
-      },
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 478
-      }
-    ]
-  },
-  {
-    "id": "line-298997fe6ca89b3c",
-    "text": "温暖谁的幸福 让我羡慕",
-    "occurrences": [
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 461
-      },
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 470
       },
       {
         "document": "逆向穿行",
@@ -3571,22 +3544,6 @@
         "document": "逆向穿行",
         "paragraph": 0,
         "line": 477
-      },
-      {
-        "document": "逆向穿行",
-        "paragraph": 0,
-        "line": 479
-      }
-    ]
-  },
-  {
-    "id": "line-8edf87ceddbf962c",
-    "text": "编曲：郁乐队",
-    "occurrences": [
-      {
-        "document": "逆时针旋转",
-        "paragraph": 1,
-        "line": 485
       }
     ]
   },
@@ -3596,13 +3553,13 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 2,
-        "line": 487
+        "paragraph": 0,
+        "line": 480
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 19,
-        "line": 521
+        "paragraph": 17,
+        "line": 514
       }
     ]
   },
@@ -3612,13 +3569,13 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 3,
-        "line": 489
+        "paragraph": 1,
+        "line": 482
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 19,
-        "line": 522
+        "paragraph": 17,
+        "line": 515
       }
     ]
   },
@@ -3628,13 +3585,13 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 4,
-        "line": 491
+        "paragraph": 2,
+        "line": 484
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 19,
-        "line": 523
+        "paragraph": 17,
+        "line": 516
       }
     ]
   },
@@ -3644,13 +3601,13 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 5,
-        "line": 493
+        "paragraph": 3,
+        "line": 486
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 20,
-        "line": 525
+        "paragraph": 18,
+        "line": 518
       }
     ]
   },
@@ -3660,13 +3617,13 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 6,
-        "line": 495
+        "paragraph": 4,
+        "line": 488
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 21,
-        "line": 527
+        "paragraph": 19,
+        "line": 520
       }
     ]
   },
@@ -3676,13 +3633,13 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 7,
-        "line": 497
+        "paragraph": 5,
+        "line": 490
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 22,
-        "line": 529
+        "paragraph": 20,
+        "line": 522
       }
     ]
   },
@@ -3692,13 +3649,13 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 8,
-        "line": 499
+        "paragraph": 6,
+        "line": 492
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 23,
-        "line": 531
+        "paragraph": 21,
+        "line": 524
       }
     ]
   },
@@ -3708,8 +3665,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 9,
-        "line": 501
+        "paragraph": 7,
+        "line": 494
       }
     ]
   },
@@ -3719,8 +3676,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 10,
-        "line": 503
+        "paragraph": 8,
+        "line": 496
       }
     ]
   },
@@ -3730,8 +3687,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 11,
-        "line": 505
+        "paragraph": 9,
+        "line": 498
       }
     ]
   },
@@ -3741,8 +3698,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 12,
-        "line": 507
+        "paragraph": 10,
+        "line": 500
       }
     ]
   },
@@ -3752,8 +3709,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 13,
-        "line": 509
+        "paragraph": 11,
+        "line": 502
       }
     ]
   },
@@ -3763,8 +3720,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 14,
-        "line": 511
+        "paragraph": 12,
+        "line": 504
       }
     ]
   },
@@ -3774,8 +3731,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 15,
-        "line": 513
+        "paragraph": 13,
+        "line": 506
       }
     ]
   },
@@ -3785,8 +3742,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 16,
-        "line": 515
+        "paragraph": 14,
+        "line": 508
       }
     ]
   },
@@ -3796,8 +3753,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 17,
-        "line": 517
+        "paragraph": 15,
+        "line": 510
       }
     ]
   },
@@ -3807,8 +3764,8 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
-        "paragraph": 18,
-        "line": 519
+        "paragraph": 16,
+        "line": 512
       }
     ]
   },
@@ -3818,18 +3775,18 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
+        "paragraph": 22,
+        "line": 526
+      },
+      {
+        "document": "逆时针旋转",
         "paragraph": 24,
-        "line": 533
+        "line": 530
       },
       {
         "document": "逆时针旋转",
         "paragraph": 26,
-        "line": 537
-      },
-      {
-        "document": "逆时针旋转",
-        "paragraph": 28,
-        "line": 541
+        "line": 534
       }
     ]
   },
@@ -3839,56 +3796,23 @@
     "occurrences": [
       {
         "document": "逆时针旋转",
+        "paragraph": 23,
+        "line": 528
+      },
+      {
+        "document": "逆时针旋转",
         "paragraph": 25,
-        "line": 535
+        "line": 532
       },
       {
         "document": "逆时针旋转",
         "paragraph": 27,
-        "line": 539
+        "line": 536
       },
       {
         "document": "逆时针旋转",
-        "paragraph": 29,
-        "line": 543
-      },
-      {
-        "document": "逆时针旋转",
-        "paragraph": 30,
-        "line": 545
-      }
-    ]
-  },
-  {
-    "id": "line-b64f53750c9d384f",
-    "text": "录音棚：Woo Sound Studio",
-    "occurrences": [
-      {
-        "document": "逆时针旋转",
-        "paragraph": 31,
-        "line": 547
-      }
-    ]
-  },
-  {
-    "id": "line-6619495a0d913b74",
-    "text": "录音师：孔德珮",
-    "occurrences": [
-      {
-        "document": "逆时针旋转",
-        "paragraph": 32,
-        "line": 549
-      }
-    ]
-  },
-  {
-    "id": "line-66e9602149809513",
-    "text": "混音师：孔德珮",
-    "occurrences": [
-      {
-        "document": "逆时针旋转",
-        "paragraph": 33,
-        "line": 551
+        "paragraph": 28,
+        "line": 538
       }
     ]
   },
@@ -3899,7 +3823,7 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 554
+        "line": 541
       }
     ]
   },
@@ -3910,17 +3834,17 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 556
+        "line": 543
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 560
+        "line": 547
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 568
+        "line": 555
       }
     ]
   },
@@ -3931,17 +3855,17 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 557
+        "line": 544
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 561
+        "line": 548
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 569
+        "line": 556
       }
     ]
   },
@@ -3952,17 +3876,17 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 558
+        "line": 545
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 562
+        "line": 549
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 570
+        "line": 557
       }
     ]
   },
@@ -3973,42 +3897,42 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
+        "line": 550
+      },
+      {
+        "document": "郁郁而终",
+        "paragraph": 0,
+        "line": 551
+      },
+      {
+        "document": "郁郁而终",
+        "paragraph": 0,
+        "line": 552
+      },
+      {
+        "document": "郁郁而终",
+        "paragraph": 0,
+        "line": 553
+      },
+      {
+        "document": "郁郁而终",
+        "paragraph": 0,
+        "line": 558
+      },
+      {
+        "document": "郁郁而终",
+        "paragraph": 0,
+        "line": 561
+      },
+      {
+        "document": "郁郁而终",
+        "paragraph": 0,
         "line": 563
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 564
-      },
-      {
-        "document": "郁郁而终",
-        "paragraph": 0,
-        "line": 565
-      },
-      {
-        "document": "郁郁而终",
-        "paragraph": 0,
         "line": 566
-      },
-      {
-        "document": "郁郁而终",
-        "paragraph": 0,
-        "line": 571
-      },
-      {
-        "document": "郁郁而终",
-        "paragraph": 0,
-        "line": 574
-      },
-      {
-        "document": "郁郁而终",
-        "paragraph": 0,
-        "line": 576
-      },
-      {
-        "document": "郁郁而终",
-        "paragraph": 0,
-        "line": 579
       }
     ]
   },
@@ -4019,12 +3943,12 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 572
+        "line": 559
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 577
+        "line": 564
       }
     ]
   },
@@ -4035,12 +3959,12 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 573
+        "line": 560
       },
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 578
+        "line": 565
       }
     ]
   },
@@ -4051,7 +3975,7 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 575
+        "line": 562
       }
     ]
   },
@@ -4062,7 +3986,7 @@
       {
         "document": "郁郁而终",
         "paragraph": 0,
-        "line": 580
+        "line": 567
       }
     ]
   },
@@ -4073,12 +3997,12 @@
       {
         "document": "针锋相对",
         "paragraph": 0,
-        "line": 583
+        "line": 570
       },
       {
         "document": "针锋相对",
         "paragraph": 1,
-        "line": 588
+        "line": 575
       }
     ]
   },
@@ -4089,12 +4013,12 @@
       {
         "document": "针锋相对",
         "paragraph": 0,
-        "line": 584
+        "line": 571
       },
       {
         "document": "针锋相对",
         "paragraph": 1,
-        "line": 589
+        "line": 576
       }
     ]
   },
@@ -4105,12 +4029,12 @@
       {
         "document": "针锋相对",
         "paragraph": 0,
-        "line": 585
+        "line": 572
       },
       {
         "document": "针锋相对",
         "paragraph": 1,
-        "line": 590
+        "line": 577
       }
     ]
   },
@@ -4121,12 +4045,12 @@
       {
         "document": "针锋相对",
         "paragraph": 0,
-        "line": 586
+        "line": 573
       },
       {
         "document": "针锋相对",
         "paragraph": 1,
-        "line": 591
+        "line": 578
       }
     ]
   },
@@ -4137,12 +4061,12 @@
       {
         "document": "针锋相对",
         "paragraph": 2,
-        "line": 593
+        "line": 580
       },
       {
         "document": "针锋相对",
         "paragraph": 3,
-        "line": 597
+        "line": 584
       }
     ]
   },
@@ -4153,12 +4077,12 @@
       {
         "document": "针锋相对",
         "paragraph": 2,
-        "line": 594
+        "line": 581
       },
       {
         "document": "针锋相对",
         "paragraph": 4,
-        "line": 600
+        "line": 587
       }
     ]
   },
@@ -4169,12 +4093,12 @@
       {
         "document": "针锋相对",
         "paragraph": 2,
-        "line": 595
+        "line": 582
       },
       {
         "document": "针锋相对",
         "paragraph": 4,
-        "line": 601
+        "line": 588
       }
     ]
   },
@@ -4185,7 +4109,7 @@
       {
         "document": "针锋相对",
         "paragraph": 3,
-        "line": 598
+        "line": 585
       }
     ]
   },
@@ -4196,7 +4120,7 @@
       {
         "document": "针锋相对",
         "paragraph": 4,
-        "line": 602
+        "line": 589
       }
     ]
   },
@@ -4207,7 +4131,7 @@
       {
         "document": "针锋相对",
         "paragraph": 4,
-        "line": 603
+        "line": 590
       }
     ]
   },
@@ -4218,12 +4142,12 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 606
+        "line": 593
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 614
+        "line": 601
       }
     ]
   },
@@ -4234,12 +4158,12 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 607
+        "line": 594
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 615
+        "line": 602
       }
     ]
   },
@@ -4250,7 +4174,7 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 608
+        "line": 595
       }
     ]
   },
@@ -4261,7 +4185,7 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 609
+        "line": 596
       }
     ]
   },
@@ -4272,17 +4196,17 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 610
+        "line": 597
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 618
+        "line": 605
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 622
+        "line": 609
       }
     ]
   },
@@ -4293,17 +4217,17 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 611
+        "line": 598
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 619
+        "line": 606
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 623
+        "line": 610
       }
     ]
   },
@@ -4314,17 +4238,17 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 612
+        "line": 599
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 620
+        "line": 607
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 624
+        "line": 611
       }
     ]
   },
@@ -4335,17 +4259,17 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 613
+        "line": 600
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 621
+        "line": 608
       },
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 625
+        "line": 612
       }
     ]
   },
@@ -4356,7 +4280,7 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 616
+        "line": 603
       }
     ]
   },
@@ -4367,7 +4291,7 @@
       {
         "document": "随行如影",
         "paragraph": 0,
-        "line": 617
+        "line": 604
       }
     ]
   }
